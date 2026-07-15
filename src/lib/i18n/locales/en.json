@@ -1,0 +1,194 @@
+{
+  "nav": {
+    "brand": "Paraíso Fishing Park",
+    "attractions": "Attractions",
+    "menu": "Menu",
+    "packages": "Packages",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "reserve": "Book now"
+  },
+  "lang": {
+    "switch": "Change language",
+    "pt": "Portuguese",
+    "en": "English",
+    "es": "Spanish"
+  },
+  "hero": {
+    "badge": "Catch & Pay • Andirá — Brazil",
+    "title": "Hook it, grill it, and enjoy a full day by the lake",
+    "subtitle": "Lakes stocked with tilapia and catfish, huts with barbecue grills, and the freshest fish around — just minutes from town.",
+    "ctaReserve": "Book on WhatsApp",
+    "ctaMenu": "See the menu"
+  },
+  "features": {
+    "title": "Why Paraíso?",
+    "subtitle": "Everything you need for a full day of fishing and great food.",
+    "items": {
+      "lago": {
+        "title": "Well-stocked lakes",
+        "desc": "Tilapia, catfish and tambaqui all year round."
+      },
+      "peixe": {
+        "title": "Fresh fish",
+        "desc": "From hook to grill: you catch it, our kitchen cooks it."
+      },
+      "familia": {
+        "title": "Family area",
+        "desc": "Playground, shade and a safe space for the kids."
+      },
+      "brasa": {
+        "title": "Hut with grill",
+        "desc": "Rent a hut and fire up your own barbecue."
+      }
+    }
+  },
+  "attractions": {
+    "title": "What awaits you here",
+    "subtitle": "Far more than fishing: a complete day out.",
+    "items": {
+      "pescaria-esportiva": {
+        "title": "Sport fishing",
+        "desc": "Catch and release or take it home — bait and gear available on site."
+      },
+      "lago-farto": {
+        "title": "Stocked lakes",
+        "desc": "Several lakes with fish of all sizes and species."
+      },
+      "area-familia": {
+        "title": "Family fun",
+        "desc": "Easy trail, playground and shaded picnic areas."
+      },
+      "quiosque-churrasco": {
+        "title": "Huts & barbecue",
+        "desc": "Covered spots with grill, sink and table for your group."
+      }
+    }
+  },
+  "menu": {
+    "title": "From the lake to your plate",
+    "subtitle": "Fresh fish cooked to order. Prices per serving.",
+    "categories": {
+      "peixe": "Fish",
+      "porcao": "Sides",
+      "bebida": "Drinks"
+    },
+    "cta": "Order on arrival",
+    "items": {
+      "tilapia-grelhada": {
+        "name": "Grilled tilapia",
+        "desc": "Grilled fillet with rice, toasted cassava flour and vinaigrette."
+      },
+      "pintado-na-brasa": {
+        "name": "Char-grilled catfish",
+        "desc": "Catfish steak grilled over embers with boiled cassava."
+      },
+      "tambaqui-assado": {
+        "name": "Roasted tambaqui",
+        "desc": "Slow-roasted tambaqui ribs, house seasoning."
+      },
+      "iscas-de-tilapia": {
+        "name": "Tilapia strips",
+        "desc": "Crispy breaded strips with tartar sauce."
+      },
+      "porcao-mandioca": {
+        "name": "Fried cassava",
+        "desc": "Generous portion of crisp fried cassava."
+      },
+      "caldo-de-piranha": {
+        "name": "Piranha broth",
+        "desc": "Rich, spicy broth served hot."
+      },
+      "suco-natural": {
+        "name": "Fresh juice",
+        "desc": "Made to order with seasonal fruit."
+      },
+      "cerveja-artesanal": {
+        "name": "Craft beer",
+        "desc": "Ice-cold bottle from a local brewery."
+      }
+    }
+  },
+  "gallery": {
+    "title": "A day at Paraíso",
+    "subtitle": "From sunrise on the lake to sunset on the deck.",
+    "alt": {
+      "lago-amanhecer": "Calm lake at sunrise",
+      "peixe-fisgado": "Freshly caught fish",
+      "prato-peixe": "Plate of grilled fish",
+      "familia-pier": "Family on the lake pier",
+      "churrasco-quiosque": "Barbecue at the hut",
+      "por-do-sol": "Sunset over the water"
+    }
+  },
+  "packages": {
+    "title": "Packages & prices",
+    "subtitle": "Pick your day. Book on WhatsApp.",
+    "popular": "Most popular",
+    "cta": "Book",
+    "items": {
+      "pesque-pague-kg": {
+        "name": "Catch & Pay by kg",
+        "unit": "/ kg of fish",
+        "desc": "Free entry. Pay only for the fish you catch, by weight."
+      },
+      "day-use-familia": {
+        "name": "Family Day Use",
+        "unit": "/ per person",
+        "desc": "All-day access, reserved hut and rod included."
+      },
+      "festa-aniversario": {
+        "name": "Birthday party",
+        "unit": "/ package (up to 20 people)",
+        "desc": "Private area, barbecue grill and support staff."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "They keep coming back",
+    "subtitle": "What families who spend the day with us have to say.",
+    "items": {
+      "depoimento-marcia": {
+        "name": "Márcia S.",
+        "quote": "Super fresh fish and the kids loved fishing. We come back every month!"
+      },
+      "depoimento-joao": {
+        "name": "João P.",
+        "quote": "Best fishing park around. Clean facilities and top-notch service."
+      },
+      "depoimento-fernanda": {
+        "name": "Fernanda R.",
+        "quote": "The hut with a grill made our family weekend."
+      }
+    }
+  },
+  "location": {
+    "title": "Getting here",
+    "subtitle": "Easy access, free on-site parking.",
+    "addressLabel": "Address",
+    "hoursLabel": "Hours",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "directions": "Get directions",
+    "hours": {
+      "weekdays": "Tue–Fri: 8am — 6pm",
+      "weekend": "Sat, Sun & holidays: 7am — 8pm",
+      "closed": "Monday: closed"
+    }
+  },
+  "cta": {
+    "title": "Fancy some fishing this weekend?",
+    "subtitle": "Grab your hut before we sell out. Quick booking on WhatsApp.",
+    "button": "Book now"
+  },
+  "footer": {
+    "tagline": "Catch & pay, restaurant and leisure by the lake in Andirá, Brazil.",
+    "navLabel": "Navigation",
+    "followLabel": "Follow us",
+    "rights": "All rights reserved.",
+    "disclaimer": "Illustrative content — images, prices and hours are examples."
+  },
+  "whatsapp": {
+    "defaultMessage": "Hi! I'd like to book a day at Pesqueiro Paraíso."
+  }
+}

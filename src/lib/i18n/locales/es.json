@@ -1,0 +1,194 @@
+{
+  "nav": {
+    "brand": "Pesquero Paraíso",
+    "attractions": "Atracciones",
+    "menu": "Menú",
+    "packages": "Paquetes",
+    "gallery": "Galería",
+    "contact": "Contacto",
+    "reserve": "Reservar"
+  },
+  "lang": {
+    "switch": "Cambiar idioma",
+    "pt": "Portugués",
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "hero": {
+    "badge": "Pesca y Paga • Andirá — Brasil",
+    "title": "Pesca, asa y disfruta un día entero junto al lago",
+    "subtitle": "Lagos repletos de tilapias y bagres, quioscos con parrilla y el pescado más fresco de la región, a pocos minutos de la ciudad.",
+    "ctaReserve": "Reservar por WhatsApp",
+    "ctaMenu": "Ver el menú"
+  },
+  "features": {
+    "title": "¿Por qué Paraíso?",
+    "subtitle": "Todo lo que necesitas para un día completo de pesca y buena comida.",
+    "items": {
+      "lago": {
+        "title": "Lagos repletos",
+        "desc": "Tilapias, bagres y tambaquíes durante todo el año."
+      },
+      "peixe": {
+        "title": "Pescado fresco",
+        "desc": "Del anzuelo a la parrilla: tú pescas y la cocina lo prepara."
+      },
+      "familia": {
+        "title": "Área familiar",
+        "desc": "Parque infantil, sombra y espacio seguro para los niños."
+      },
+      "brasa": {
+        "title": "Quiosco con parrilla",
+        "desc": "Alquila un quiosco y haz tu propio asado."
+      }
+    }
+  },
+  "attractions": {
+    "title": "Lo que te espera aquí",
+    "subtitle": "Mucho más que pescar: un día de ocio completo.",
+    "items": {
+      "pescaria-esportiva": {
+        "title": "Pesca deportiva",
+        "desc": "Pesca y suelta o llévalo a casa, con carnada y equipo en el lugar."
+      },
+      "lago-farto": {
+        "title": "Lagos abastecidos",
+        "desc": "Varios lagos con peces de distintos tamaños y especies."
+      },
+      "area-familia": {
+        "title": "Diversión en familia",
+        "desc": "Sendero suave, parque infantil y zonas de picnic con sombra."
+      },
+      "quiosque-churrasco": {
+        "title": "Quioscos y asado",
+        "desc": "Espacios cubiertos con parrilla, pileta y mesa para tu grupo."
+      }
+    }
+  },
+  "menu": {
+    "title": "Del lago a tu plato",
+    "subtitle": "Pescado fresco preparado al momento. Precios por porción.",
+    "categories": {
+      "peixe": "Pescados",
+      "porcao": "Porciones",
+      "bebida": "Bebidas"
+    },
+    "cta": "Pide al llegar",
+    "items": {
+      "tilapia-grelhada": {
+        "name": "Tilapia a la parrilla",
+        "desc": "Filete a la parrilla con arroz, harina tostada y vinagreta."
+      },
+      "pintado-na-brasa": {
+        "name": "Bagre a la brasa",
+        "desc": "Rodaja de bagre asada a la brasa con mandioca cocida."
+      },
+      "tambaqui-assado": {
+        "name": "Tambaquí asado",
+        "desc": "Costillas de tambaquí asadas lentamente, sazón de la casa."
+      },
+      "iscas-de-tilapia": {
+        "name": "Tiras de tilapia",
+        "desc": "Tiras empanadas crujientes con salsa tártara."
+      },
+      "porcao-mandioca": {
+        "name": "Mandioca frita",
+        "desc": "Porción generosa de mandioca frita crujiente."
+      },
+      "caldo-de-piranha": {
+        "name": "Caldo de piraña",
+        "desc": "Caldo espeso y picante, servido caliente."
+      },
+      "suco-natural": {
+        "name": "Jugo natural",
+        "desc": "Hecho al momento con frutas de estación."
+      },
+      "cerveja-artesanal": {
+        "name": "Cerveza artesanal",
+        "desc": "Botella bien fría de cervecería local."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Un día en Paraíso",
+    "subtitle": "Del amanecer en el lago al atardecer en la terraza.",
+    "alt": {
+      "lago-amanhecer": "Lago tranquilo al amanecer",
+      "peixe-fisgado": "Pez recién pescado",
+      "prato-peixe": "Plato de pescado a la parrilla",
+      "familia-pier": "Familia en el muelle del lago",
+      "churrasco-quiosque": "Asado en el quiosco",
+      "por-do-sol": "Atardecer sobre el agua"
+    }
+  },
+  "packages": {
+    "title": "Paquetes y precios",
+    "subtitle": "Elige tu día. Reserva por WhatsApp.",
+    "popular": "Más elegido",
+    "cta": "Reservar",
+    "items": {
+      "pesque-pague-kg": {
+        "name": "Pesca y Paga por kg",
+        "unit": "/ kg de pescado",
+        "desc": "Entrada libre. Pagas solo el pescado que pesques, por peso."
+      },
+      "day-use-familia": {
+        "name": "Day Use Familiar",
+        "unit": "/ por persona",
+        "desc": "Acceso todo el día, quiosco reservado y caña incluida."
+      },
+      "festa-aniversario": {
+        "name": "Fiesta de cumpleaños",
+        "unit": "/ paquete (hasta 20 personas)",
+        "desc": "Espacio exclusivo, parrilla y equipo de apoyo."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Quien viene, vuelve",
+    "subtitle": "Lo que dicen las familias que pasan el día con nosotros.",
+    "items": {
+      "depoimento-marcia": {
+        "name": "Márcia S.",
+        "quote": "Pescado fresquísimo y los niños amaron pescar. ¡Volvemos cada mes!"
+      },
+      "depoimento-joao": {
+        "name": "João P.",
+        "quote": "El mejor pesca y paga de la región. Instalaciones limpias y atención de 10."
+      },
+      "depoimento-fernanda": {
+        "name": "Fernanda R.",
+        "quote": "El quiosco con parrilla salvó nuestro fin de semana en familia."
+      }
+    }
+  },
+  "location": {
+    "title": "Cómo llegar",
+    "subtitle": "Fácil acceso, estacionamiento gratuito en el lugar.",
+    "addressLabel": "Dirección",
+    "hoursLabel": "Horario",
+    "phoneLabel": "Teléfono",
+    "emailLabel": "Correo",
+    "directions": "Cómo llegar",
+    "hours": {
+      "weekdays": "Mar a vie: 8h — 18h",
+      "weekend": "Sáb, dom y feriados: 7h — 20h",
+      "closed": "Lunes: cerrado"
+    }
+  },
+  "cta": {
+    "title": "¿Vamos a pescar este fin de semana?",
+    "subtitle": "Asegura tu quiosco antes de que se llene. Reserva rápida por WhatsApp.",
+    "button": "Reservar ahora"
+  },
+  "footer": {
+    "tagline": "Pesca y paga, restaurante y ocio junto al lago en Andirá, Brasil.",
+    "navLabel": "Navegación",
+    "followLabel": "Síguenos",
+    "rights": "Todos los derechos reservados.",
+    "disclaimer": "Contenido ilustrativo — imágenes, precios y horarios son ejemplos."
+  },
+  "whatsapp": {
+    "defaultMessage": "¡Hola! Me gustaría reservar un día en Pesqueiro Paraíso."
+  }
+}

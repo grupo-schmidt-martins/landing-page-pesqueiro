@@ -1,0 +1,34 @@
+name: Deploy
+
+# A push to main runs the tests and, only if they pass, asks Dokploy to clone,
+# build and publish. Dokploy's own auto deploy stays off.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    name: Deploy to production
+    needs: [ci]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy with Dokploy
+        run: .github/scripts/dokploy-deploy.sh
+        env:
+          DOKPLOY_KIND: application
+          DOKPLOY_URL: ${{ secrets.DOKPLOY_URL }}
+          DOKPLOY_API_KEY: ${{ secrets.DOKPLOY_API_KEY }}
+          DOKPLOY_APP_ID: ${{ secrets.DOKPLOY_APP_ID_PRD }}
+          HEALTH_URL: https://pesquepagueparaisosap.com.br/health

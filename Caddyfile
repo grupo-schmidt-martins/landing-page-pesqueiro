@@ -1,0 +1,34 @@
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+:8080 {
+	# Answered before the redirect, so any host can be checked.
+	handle /health {
+		respond "ok" 200
+	}
+
+	@alias host www.pesquepagueparaisosap.com.br
+	handle @alias {
+		redir https://pesquepagueparaisosap.com.br{uri} permanent
+	}
+
+	handle {
+		header {
+			X-Content-Type-Options nosniff
+			Referrer-Policy strict-origin-when-cross-origin
+			-Server
+			# Contact data is still a placeholder (src/lib/data/site.ts): keep the
+			# site out of search engines until it is real.
+			X-Robots-Tag "noindex, nofollow"
+		}
+		encode zstd gzip
+		root * /srv
+		@immutable path /_app/immutable/*
+		header @immutable Cache-Control "public, max-age=31536000, immutable"
+		try_files {path} {path}.html
+		file_server
+	}
+}

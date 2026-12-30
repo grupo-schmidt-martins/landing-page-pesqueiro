@@ -48,8 +48,11 @@ api -X POST "$base_url/api/$DOKPLOY_KIND.deploy" \
   -H 'content-type: application/json' -d "$payload" >/dev/null
 echo "Deploy requested: $title"
 
+# Dokploy replaces the title with the commit message when a deploy ends, so the
+# title (or the commit, if it already ended) only finds the id to follow.
 deadline=$((SECONDS + timeout_seconds))
 status=queued
+deployment_id=
 while [ "$status" != "done" ]; do
   if [ "$SECONDS" -ge "$deadline" ]; then
     echo "::error::Deploy still '$status' after ${timeout_seconds}s; expected 'done'"
@@ -61,9 +64,14 @@ while [ "$status" != "done" ]; do
     echo "Dokploy did not answer, trying again"
     continue
   fi
-  current="$(jq -r --argjson known "$known_ids" --arg title "$title" \
-    '[.[] | select(.title == $title and (.deploymentId | IN($known[]) | not))][0].status // "queued"' \
-    <<<"$deployments")"
+  if [ -z "$deployment_id" ]; then
+    deployment_id="$(jq -r --argjson known "$known_ids" --arg title "$title" --arg commit "Commit: ${GITHUB_SHA:-local}" \
+      '[.[] | select((.deploymentId | IN($known[]) | not) and (.title == $title or .description == $commit))][0].deploymentId // ""' \
+      <<<"$deployments")"
+    [ -z "$deployment_id" ] || echo "Deploy found: $deployment_id"
+  fi
+  current="$(jq -r --arg id "$deployment_id" \
+    '[.[] | select(.deploymentId == $id)][0].status // "queued"' <<<"$deployments")"
   [ "$current" = "$status" ] || echo "Deploy status: $current"
   status="$current"
   case "$status" in
